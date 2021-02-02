@@ -36,3 +36,7 @@
 ### Units Form
 <img src='https://i.ibb.co/FxbSKjq/manage-units-form.png' width="500" height="400">
 
+***
+### Lease Form
+<img src='https://i.ibb.co/ZBTktSQ/manage-leasing.png' width="500" height="400">
+
