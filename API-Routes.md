@@ -21,8 +21,12 @@
 * /unit/new [POST]
 * /unit/:id/details
 * /unit/:id/edit [POST]
-* /unit/:id/addTenant [POST]
-* /unit/:id/removeTenant [POST]
 * /unit/:id/addPhoto [POST]
+
+## Lease
+* /lease/new [POST]
+* /lease/:id/edit [POST]
+* /lease/:id/details
+* /lease/:id/delete [POST]
 
 
