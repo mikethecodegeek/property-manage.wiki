@@ -7,6 +7,7 @@ SignupForm
 PropertiesForm  
 TenantsForm  
 UnitsForm  
+LeaseForm 
 
 ProfilePage
 * UserInfo
